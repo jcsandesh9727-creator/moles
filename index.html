@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mole Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1>Mole Whack</h1>
+      <div class="scoreboard">Score: <span id="score">0</span></div>
+      <div id="message" class="message" aria-live="polite"></div>
+      <div class="grid" id="grid">
+        <div class="hole"><div class="mole" data-index="0"></div></div>
+        <div class="hole"><div class="mole" data-index="1"></div></div>
+        <div class="hole"><div class="mole" data-index="2"></div></div>
+      </div>
+      <button id="restart">Restart</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
